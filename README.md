@@ -48,5 +48,4 @@ docker compose exec db psql -U bloom -d bloom -c 'SELECT login, left(password_ha
 docker compose exec db psql -U bloom -d bloom -c 'SELECT * FROM role_permissions;'
 docker compose exec backend pytest -q
 ```
-Тесты используют изолированную SQLite, а не рабочую PostgreSQL. В среде подготовки 9 тестов прошли; Docker и браузер не проверены. Для отчёта нужны собственные снимки запуска.
-5. Создайте Git-репозиторий, распределите реальные задачи и сделайте коммиты от каждого участника. Снимите `git log --oneline --all --graph`.
+Тесты используют изолированную SQLite, а не рабочую PostgreSQL. В среде подготовки 9 тестов прошли
